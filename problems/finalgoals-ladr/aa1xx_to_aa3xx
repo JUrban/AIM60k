@@ -1,0 +1,1 @@
+a(x,x,a(z,u,w)) = 1 & a(x,y,a(x,u,w)) = 1 & a(x,y,a(z,x,w)) = 1 & a(x,y,a(z,u,x)) = 1 & a(x,y,a(y,u,w)) = 1 & a(x,y,a(z,y,w)) = 1 & a(x,y,a(z,u,y)) = 1 & a(x,y,a(z,z,w)) = 1 & a(x,y,a(z,u,z)) = 1 & a(x,y,a(z,u,u)) = 1.
